@@ -1,0 +1,10 @@
+.venv/
+data/
+mlflow.db
+mlruns/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+~$*
+*.pdf
+!report.pdf
