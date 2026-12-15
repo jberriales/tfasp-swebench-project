@@ -1,0 +1,5 @@
+tags.mlflow.runName,tags.feature_set,params.model,metrics.cv_auc_mean,metrics.cv_auc_std,metrics.cv_f1_mean
+behaviour-RandomForest,behaviour,RandomForest,0.6910901195214446,0.017978729170416662,0.7203164690930294
+behaviour-LogReg,behaviour,LogReg,0.6906813655427004,0.03416792429956681,0.7324828745809847
+pre_run-RandomForest,pre_run,RandomForest,0.5297492039421933,0.03218667545146954,0.6583124921668052
+pre_run-LogReg,pre_run,LogReg,0.5347659902106363,0.016754028473073477,0.6495526366719068
